@@ -1,0 +1,5 @@
+{
+  "name": "AI Fraud Detector",
+  "description": "An AI-powered tool to analyze text for potential signs of scams, phishing, or fraudulent activity. Paste any suspicious text to get an instant risk assessment and recommendations.",
+  "requestFramePermissions": []
+}
